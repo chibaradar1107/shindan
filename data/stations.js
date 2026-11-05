@@ -1,5 +1,5 @@
 // このファイルは scripts/update_prices.py が毎月自動で書き換えます。tp（駅近の相場）を手で直すと、次からはその値に変化率が掛かります。
-window.STATION_DATA_META = {"updated": "2026-10-29", "source": "千葉レーダー集計をベースに、国土交通省 不動産情報ライブラリの取引価格の変化率で毎月補正", "areaSource": "国土交通省 不動産情報ライブラリ（取引価格・成約価格）を千葉レーダーが加工", "periodFrom": "2024年第3四半期", "periodTo": "2026年第2四半期", "areaMethod": "駅を最寄りとする住宅地の土地（80〜500㎡・市街化調整区域を除く）の取引の坪単価の中央値。バス圏を含む", "adjustedStations": 97, "baselineStations": 0, "keptStations": 65};
+window.STATION_DATA_META = {"updated": "2026-11-05", "source": "千葉レーダー集計をベースに、国土交通省 不動産情報ライブラリの取引価格の変化率で毎月補正", "areaSource": "国土交通省 不動産情報ライブラリ（取引価格・成約価格）を千葉レーダーが加工", "periodFrom": "2024年第3四半期", "periodTo": "2026年第2四半期", "areaMethod": "駅を最寄りとする住宅地の土地（80〜500㎡・市街化調整区域を除く）の取引の坪単価の中央値。バス圏を含む", "adjustedStations": 97, "baselineStations": 0, "keptStations": 65};
 window.STATION_PRICE_DATA = [
 // 東武野田線
 {s:"南桜井",l:"東武野田線",tp:30.0,n:42,area:19.5,an:23,src:"mlit"},
